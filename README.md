@@ -1,4 +1,4 @@
-# YMH219-NotepadApp
+# NTP-NotepadApp
 
 Kısa Açıklama: C# Windows Forms, dosya işlemleri (`System.IO`) ve JSON serileştirme (`System.Text.Json`) kullanılarak geliştirilmiş; notları kalıcı olarak saklayan, kategori ve anahtar kelimeye göre filtreleyen ve `.txt` biçiminde dışa aktarabilen masaüstü not defteri uygulaması.
 
